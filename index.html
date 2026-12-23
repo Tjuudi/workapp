@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Home Workout</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Workout</h1>
+    <span id="clock" role="timer" aria-label="Workout time" hidden>0:00</span>
+    <button id="finish" class="primary" data-action="finish" hidden>Finish</button>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="rest" hidden>
+    <span id="rest-label">Rest</span>
+    <strong id="rest-time" role="timer">0:00</strong>
+    <button data-action="skip-rest" aria-label="Skip rest">✕</button>
+  </div>
+
+  <nav>
+    <button data-tab="workout">Workout</button>
+    <button data-tab="memories">Memories</button>
+    <button data-tab="goals">Goals</button>
+  </nav>
+
+  <dialog id="dialog">
+    <p id="dialog-text"></p>
+    <div class="row">
+      <button id="dialog-no">Cancel</button>
+      <button id="dialog-yes" class="primary"></button>
+    </div>
+  </dialog>
+
+  <script src="workout.js"></script>
+  <script src="figures.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
